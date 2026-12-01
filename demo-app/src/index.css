@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base styles ─────────────────────────────────────────── */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+/* ── UX Issue Mode — applied via body.ux-issue-mode ──────── */
+body.ux-issue-mode {
+  /* Issue: tiny base font */
+  font-size: 11px !important;
+}
+
+body.ux-issue-mode .ux-contrast-issue {
+  color: #aaa !important;
+  background-color: #bbb !important;
+}
+
+body.ux-issue-mode .ux-small-text {
+  font-size: 9px !important;
+}
+
+body.ux-issue-mode .ux-btn-issue {
+  background: #ccc !important;
+  color: #ddd !important;
+  font-size: 9px !important;
+  padding: 2px 4px !important;
+  border-radius: 2px !important;
+}
+
+body.ux-issue-mode .ux-hidden-label label {
+  display: none !important;
+}
+
+body.ux-issue-mode input:focus,
+body.ux-issue-mode button:focus,
+body.ux-issue-mode a:focus,
+body.ux-issue-mode select:focus {
+  /* Issue: no visible focus ring */
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+body.ux-issue-mode .ux-nav-issue nav a {
+  font-size: 8px !important;
+  color: #bbb !important;
+  margin: 0 1px !important;
+}
+
+/* ── Smooth transitions ───────────────────────────────────── */
+a { transition: color 150ms; }
+button { cursor: pointer; }
+
+/* ── Custom utilities ─────────────────────────────────────── */
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

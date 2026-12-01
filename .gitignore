@@ -1,0 +1,54 @@
+# PersonaUX AI — Root .gitignore
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── FastAPI / SQLite ──
+*.db
+*.sqlite
+*.sqlite3
+backend/screenshots/
+backend/.env
+
+# ── Node / Frontend ──
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+*.tsbuildinfo
+
+# ── Vite ──
+frontend/.vite/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors ──
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ── Environment ──
+.env
+.env.local
+.env.production
